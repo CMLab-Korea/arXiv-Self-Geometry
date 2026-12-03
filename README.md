@@ -17,7 +17,7 @@
 †Corresponding authors
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1E90FF)](https://cmlab-korea.github.io/Self-Geometry/)
-![arXiv](https://img.shields.io/badge/arXiv-TBD-b31b1b.svg)
+[![arXiv](https://img.shields.io/badge/arXiv-2608.10708-b31b1b.svg)](https://arxiv.org/abs/2608.10708)
 ![Stars](https://img.shields.io/github/stars/CMLab-Korea/arXiv-Self-Geometry?style=social)
 
 This repository is the official PyTorch implementation of
@@ -112,7 +112,7 @@ Our project-page template is adapted from [Depth Anything 3](https://depth-anyth
 @article{youn2026selfgeometry,
   title   = {Self-Geometry: GT-Free and Plug-and-Play Test-Time Adaptation for Geometrically Consistent 3D Vision Foundation Models},
   author  = {Seokhyun Youn and Dahyeon Kye and Ziyu Wan and Sung-Ho Bae and Jihyong Oh},
-  journal = {arXiv preprint arXiv:TBD},
+  journal = {arXiv preprint arXiv:2608.10708},
   year    = {2026},
 }
 ```

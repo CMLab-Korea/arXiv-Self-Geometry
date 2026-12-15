@@ -104,6 +104,8 @@ We also thank the authors of [LightGlue](https://github.com/cvg/LightGlue) and
 
 Our project-page template is adapted from [Depth Anything 3](https://depth-anything-3.github.io/).
 
+This work was supported by Institute of Information & communications Technology Planning & Evaluation (IITP, AI Computing Support Project for R&D) grant funded by the Korea government(MSIT) (RS-2026-25505492, High-Performance Research AI Computing Infrastructure Support at the 2 PFLOPS Scale).
+
 ---
 
 ## Citation
